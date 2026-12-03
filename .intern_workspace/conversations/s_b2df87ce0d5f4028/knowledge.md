@@ -4,7 +4,7 @@
 {
   "conversation_id": "s_b2df87ce0d5f4028",
   "kind": "knowledge",
-  "revision": 26667,
+  "revision": 26672,
   "schema": "intern-agent.record.v2",
   "workspace": "ai4ai-harness"
 }

@@ -4,10 +4,10 @@
 {
   "kind": "workspace",
   "mode": "idle",
-  "revision": 26667,
+  "revision": 26672,
   "schema": "intern-agent.record.v2",
-  "sync": "synced",
-  "updated_at": "2026-12-03T02:35:39.299Z",
+  "sync": "pending",
+  "updated_at": "2026-12-03T02:36:00.661Z",
   "working_conversations": 0,
   "workspace": "ai4ai-harness"
 }

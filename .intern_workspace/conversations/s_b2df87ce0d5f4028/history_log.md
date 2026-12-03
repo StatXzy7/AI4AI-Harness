@@ -459,10 +459,34 @@
       "revision": 26667,
       "task_id": null,
       "turn_id": "turn_1735"
+    },
+    {
+      "at": "2026-12-03T02:35:40.454Z",
+      "event_id": "event_26668",
+      "phase": "memory",
+      "revision": 26668,
+      "task_id": null,
+      "turn_id": null
+    },
+    {
+      "at": "2026-12-03T02:35:50.588Z",
+      "event_id": "event_26670",
+      "phase": "complete",
+      "revision": 26670,
+      "task_id": null,
+      "turn_id": "turn_1735"
+    },
+    {
+      "at": "2026-12-03T02:36:00.661Z",
+      "event_id": "event_26672",
+      "phase": "memory",
+      "revision": 26672,
+      "task_id": null,
+      "turn_id": null
     }
   ],
   "kind": "history",
-  "revision": 26667,
+  "revision": 26672,
   "schema": "intern-agent.record.v2",
   "workspace": "ai4ai-harness"
 }
@@ -527,3 +551,6 @@
 - 2026-12-03T02:35:39.256Z | result_ready | turn_1735
 - 2026-12-03T02:35:39.285Z | reply_ready | turn_1735
 - 2026-12-03T02:35:39.299Z | preparing_reply | turn_1735
+- 2026-12-03T02:35:40.454Z | memory | conversation
+- 2026-12-03T02:35:50.588Z | complete | turn_1735
+- 2026-12-03T02:36:00.661Z | memory | conversation
