@@ -347,10 +347,122 @@
       "revision": 22836,
       "task_id": null,
       "turn_id": "turn_1440"
+    },
+    {
+      "at": "2026-12-03T02:34:51.494Z",
+      "event_id": "event_26631",
+      "phase": "memory",
+      "revision": 26631,
+      "task_id": null,
+      "turn_id": null
+    },
+    {
+      "at": "2026-12-03T02:34:51.702Z",
+      "event_id": "event_26639",
+      "phase": "received",
+      "revision": 26639,
+      "task_id": null,
+      "turn_id": "turn_1735"
+    },
+    {
+      "at": "2026-12-03T02:34:51.702Z",
+      "event_id": "event_26640",
+      "phase": "memory",
+      "revision": 26640,
+      "task_id": null,
+      "turn_id": null
+    },
+    {
+      "at": "2026-12-03T02:34:51.788Z",
+      "event_id": "event_26643",
+      "phase": "running",
+      "revision": 26643,
+      "task_id": null,
+      "turn_id": "turn_1735"
+    },
+    {
+      "at": "2026-12-03T02:34:56.351Z",
+      "event_id": "event_26646",
+      "phase": "code_snapshot",
+      "revision": 26646,
+      "task_id": null,
+      "turn_id": "turn_1735"
+    },
+    {
+      "at": "2026-12-03T02:34:56.352Z",
+      "event_id": "event_26647",
+      "phase": "running",
+      "revision": 26647,
+      "task_id": null,
+      "turn_id": "turn_1735"
+    },
+    {
+      "at": "2026-12-03T02:34:57.505Z",
+      "event_id": "event_26652",
+      "phase": "memory",
+      "revision": 26652,
+      "task_id": null,
+      "turn_id": null
+    },
+    {
+      "at": "2026-12-03T02:35:38.215Z",
+      "event_id": "event_26661",
+      "phase": "evidence",
+      "revision": 26661,
+      "task_id": null,
+      "turn_id": "turn_1735"
+    },
+    {
+      "at": "2026-12-03T02:35:38.625Z",
+      "event_id": "event_26662",
+      "phase": "evidence",
+      "revision": 26662,
+      "task_id": null,
+      "turn_id": "turn_1735"
+    },
+    {
+      "at": "2026-12-03T02:35:38.626Z",
+      "event_id": "event_26663",
+      "phase": "running",
+      "revision": 26663,
+      "task_id": null,
+      "turn_id": "turn_1735"
+    },
+    {
+      "at": "2026-12-03T02:35:39.211Z",
+      "event_id": "event_26664",
+      "phase": "result_ready",
+      "revision": 26664,
+      "task_id": null,
+      "turn_id": "turn_1735"
+    },
+    {
+      "at": "2026-12-03T02:35:39.256Z",
+      "event_id": "event_26665",
+      "phase": "result_ready",
+      "revision": 26665,
+      "task_id": null,
+      "turn_id": "turn_1735"
+    },
+    {
+      "at": "2026-12-03T02:35:39.285Z",
+      "event_id": "event_26666",
+      "phase": "reply_ready",
+      "revision": 26666,
+      "task_id": null,
+      "turn_id": "turn_1735"
+    },
+    {
+      "at": "2026-12-03T02:35:39.299Z",
+      "event_id": "event_26667",
+      "phase": "preparing_reply",
+      "revision": 26667,
+      "task_id": null,
+      "turn_id": "turn_1735"
     }
   ],
   "kind": "history",
-  "revision": 22836,
+  "revision": 26667,
   "schema": "intern-agent.record.v2",
   "workspace": "ai4ai-harness"
 }
@@ -401,3 +513,17 @@
 - 2026-11-18T04:05:11.479Z | received | turn_1440
 - 2026-11-18T04:05:11.480Z | running | turn_1440
 - 2026-11-18T04:05:39.214Z | complete | turn_1440
+- 2026-12-03T02:34:51.494Z | memory | conversation
+- 2026-12-03T02:34:51.702Z | received | turn_1735
+- 2026-12-03T02:34:51.702Z | memory | conversation
+- 2026-12-03T02:34:51.788Z | running | turn_1735
+- 2026-12-03T02:34:56.351Z | code_snapshot | turn_1735
+- 2026-12-03T02:34:56.352Z | running | turn_1735
+- 2026-12-03T02:34:57.505Z | memory | conversation
+- 2026-12-03T02:35:38.215Z | evidence | turn_1735
+- 2026-12-03T02:35:38.625Z | evidence | turn_1735
+- 2026-12-03T02:35:38.626Z | running | turn_1735
+- 2026-12-03T02:35:39.211Z | result_ready | turn_1735
+- 2026-12-03T02:35:39.256Z | result_ready | turn_1735
+- 2026-12-03T02:35:39.285Z | reply_ready | turn_1735
+- 2026-12-03T02:35:39.299Z | preparing_reply | turn_1735
